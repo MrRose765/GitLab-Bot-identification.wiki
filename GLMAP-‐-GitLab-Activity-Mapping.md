@@ -1,0 +1,1 @@
+This page contains the details concerning the creation of the Activity Mapping for GitLab. This activity mapping is an adaptation of [ghmap](https://github.com/uhourri/ghmap) which is designed for GitHub.
