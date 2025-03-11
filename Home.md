@@ -1,0 +1,1 @@
+# GitLab-Bot-identification wiki
