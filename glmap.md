@@ -72,7 +72,7 @@ Obviously, some activites can be detected only on one platform. For example, `St
 
 # Links to Object Mappings
 - **Objects in common with GitHub**  
-  - [Repositories](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Responsitories)
+  - [Repositories](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Repositories)
   - [Issues](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Issues)
   - [PullRequests](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-PullRequests)
   - [Commits](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Commits)

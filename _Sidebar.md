@@ -2,7 +2,7 @@
 - [Home Page](https://github.com/MrRose765/GitLab-Bot-identification/wiki)
 - [glmap - GitLab Activity Mapping](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap)
   - **Objects in common with GitHub**  
-    - [Projects](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Projects)
+    - [Repositories](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Repositories)
     - [Issues](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Issues)
     - [PullRequests](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-PullRequests)
     - [Commits](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Commits)
