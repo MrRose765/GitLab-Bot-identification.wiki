@@ -46,20 +46,19 @@ The following table show the activities in common between GitHub and GitLab with
 
 Obviously, some activites can be detected only on one platform. For example, `StarRepository` is only available on GitHub. The following tables show the activities that are specific to GitLab and GitHub.
 
-| Activities (GitLab only)  | Actions GitLab                                                                                 |
-| ------------------------- | ---------------------------------------------------------------------------------------------- |
-| `UpdateProjectMembership` | - `JoinProject` - `opt`<br>- `LeftProject` - `opt`<br>- `ExpireProjectMembership` - `opt`      |
-| `ImportProjects`          | - `ImportProject` - `Rep`                                                                      |
-| `ManageDesigns`           | - `AddDesign`-`Opt`-`Rep`<br>- `UpdateDesign`-`Opt`-`Rep`<br>- `RemoveDesign`-`Opt`-`Rep`      |
-| `CommentDesign`           | - `CreateDesignComment` - `Rep`                                                                |
-| `CreateMilestone`         | - `CreateMilestone`                                                                            |
-| `CloseMilestone`          | - `CloseMilestone`                                                                             |
-| `DestroyMilestone`        | - `DestroyMilestone`                                                                           |
-| `CommentSnippet`          | - `CreateSnippetComment` - `Opt` - `Rep`<br>- `CreateSnippetCommentWithThread` - `Opt` - `Rep` |
-| `CreateWorkItem`          | - `CreateWorkItem` - `Rep`<br>- `CreateIssueComment` - `Opt`                                   |
-| `CloseWorkItem`           | - `CloseWorkItem` - `Rep`<br>- `CreateIssueComment` -  `Opt`                                   |
-| `CommentWikiPages`        | - `CreateWikiPageComment` - `Rep`                                                              |
-
+| Activities (GitLab only)     | Actions GitLab                                                                                     |
+| ---------------------------- | -------------------------------------------------------------------------------------------------- |
+| `UpdateRepositoryMembership` | - `JoinRepository` - `opt`<br>- `LeftRepository` - `opt`<br>- `ExpireRepositoryMembership` - `opt` |
+| `ImportRepositories`         | - `ImportRepository` - `Rep`                                                                       |
+| `ManageDesigns`              | - `AddDesign`-`Opt`-`Rep`<br>- `UpdateDesign`-`Opt`-`Rep`<br>- `RemoveDesign`-`Opt`-`Rep`          |
+| `CommentDesign`              | - `CreateDesignComment` - `Rep`                                                                    |
+| `CreateMilestone`            | - `CreateMilestone`                                                                                |
+| `CloseMilestone`             | - `CloseMilestone`                                                                                 |
+| `DestroyMilestone`           | - `DestroyMilestone`                                                                               |
+| `CommentSnippet`             | - `CreateSnippetComment` - `Opt` - `Rep`<br>- `CreateSnippetCommentWithThread` - `Opt` - `Rep`     |
+| `CreateWorkItem`             | - `CreateWorkItem` - `Rep`<br>- `CreateIssueComment` - `Opt`                                       |
+| `CloseWorkItem`              | - `CloseWorkItem` - `Rep`<br>- `CreateIssueComment` -  `Opt`                                       |
+| `CommentWikiPages`           | - `CreateWikiPageComment` - `Rep`                                                                  |
 
 | Activities (GitHub only) | Actions GitHub                                                |
 | ------------------------ | ------------------------------------------------------------- |
@@ -73,7 +72,7 @@ Obviously, some activites can be detected only on one platform. For example, `St
 
 # Links to Object Mappings
 - **Objects in common with GitHub**  
-  - [Projects](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Projects)
+  - [Repositories](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Responsitories)
   - [Issues](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Issues)
   - [PullRequests](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-PullRequests)
   - [Commits](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Commits)
