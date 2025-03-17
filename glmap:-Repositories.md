@@ -8,7 +8,7 @@ The following table shows the mapping between GitHub and GitLab events. A fully 
 | ------------------------------------ | -------------------------- | --------------------------------------------- |
 | [`CreateRepository` ](#11---createrepository)                  | `null`                     | `created`                                     |
 | [`JoinRepository`](#12---joinrepository)                     | `null`                     | `joined`                                      |
-| [`ExpireRepositoryMembership` ](#13---expirerepositorymembership)        | `null`                     | `"removed due to membership expiration from"` |
+| [`ExpireRepositoryMembership` ](#13---expirerepositorymembership)        | `null`                     | `removed due to membership expiration from` |
 | [`LeftRepository`](#14---leftrepository)                     | `null`                     | `left`                                        |
 | [`ImportRepository` ](#15---importrepository)                  | `null`                     | `imported`                                    |
 
