@@ -52,7 +52,7 @@ Obviously, some activites can be detected only on one platform. For example, `St
 | `ImportRepositories`         | - `ImportRepository` - `Rep`                                                                       |
 | `ManageDesigns`              | - `AddDesign`-`Opt`-`Rep`<br>- `UpdateDesign`-`Opt`-`Rep`<br>- `RemoveDesign`-`Opt`-`Rep`          |
 | `CommentDesign`              | - `CreateDesignComment` - `Rep`                                                                    |
-| `ManageMilestone`        | - `CreateMilestone` - `Opt` - `Rep`<br>- `CloseMilestone` - `Opt` - `Rep`<br>- `DestroyMilestone` - `Opt` - `Rep`                               | 3s          |
+| `ManageMilestones`        | - `CreateMilestone` - `Opt` - `Rep`<br>- `CloseMilestone` - `Opt` - `Rep`<br>- `DestroyMilestone` - `Opt` - `Rep`                               | 3s          |
 | `CommentSnippet`             | - `CreateSnippetComment` - `Opt` - `Rep`<br>- `CreateSnippetCommentWithThread` - `Opt` - `Rep`     |
 | `CreateWorkItem`             | - `CreateWorkItem` <br>- `CreateIssueComment` - `Opt`                                       |
 | `CloseWorkItem`              | - `CloseWorkItem` <br>- `CreateIssueComment` -  `Opt`                                       |
