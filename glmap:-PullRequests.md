@@ -132,7 +132,7 @@ Event triggered when we merge a PullRequest. In GitLab it is called accepting a 
 
 This is based on what was made in ghmap. We group all actions related to a PullRequest merge in a single activity. 
 
-*WIP*: We need to verify if it's possible to close a workitem when a PullRequest is merged.
+One might think that, since WorkItems are considered Issues, we could have a `CloseWorkItem` action after the `MergePullRequest` action. However, testing revealed that it actually returns a `CloseIssue` action. This highlights that these WorkItems are still a work in progress.
 
 **Actions**:
 - `MergePullRequest` - mandatory - non-repeatable
