@@ -22,7 +22,10 @@ To detect the actions, 3 important fields of the raw events are used:
 The mapping of each action and activity for each object type (e.g., Issue, PullRequest) is detailed on a dedicated page for each object. See all object mappings [here](#links-to-object-mappings).
 
 ## Goal of the Mapping
-WIP
+Overall, the idea is to define an activity as something that corresponds to a user action / a “click”. For example, when a user merges a pull request, they click the "Merge" button, and several actions are automatically triggered by GitLab, such as closing an issue, deleting the branch, etc. The goal is to group these resulting actions into a single activity to better represent the user's behavior.
+
+However, some activities can be very repetitive and closely related. For instance, a user might comment multiple times on a pull request. In this case, we consider that the user is performing only one activity: CommentPullRequest. This grouping makes sense because the user's focus remains on the same task, and the context doesn't significantly change between individual comments—there’s minimal context switching involved.
+
 
 ## Comparison with GitHub Activity Mapping
 The following table show the activities in common between GitHub and GitLab with their corresponding actions. `Rep` means that the action can be repeated and `Opt` means that the action is optional.
