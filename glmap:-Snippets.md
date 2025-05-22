@@ -7,11 +7,11 @@ In the case of snippets, only comments are registered in the activity feed. The 
 | [Action](#1---actions)                    | target_type                | action                                        | detection                                                    |
 | ------------------------------------ | -------------------------- | --------------------------------------------- | ------------------------------------------------------------ |
 | [`CreateSnippetComment`](#11---createsnippetcomment)              | `Note`                  | `commented on`                                | `note.noteable_type = Snippet`                                |
-| [`CreateSnippetCommentWithThread`](#12---createsnippetcommentwiththread) | `DiscussionNote`         | `commented on`                                | `note.noteable_type = Snippet`                                |
+| [`CreateSnippetThread`](#12---createsnippetThread) | `DiscussionNote`         | `commented on`                                | `note.noteable_type = Snippet`                                |
 
 | [Activity](#2---activities)                     | Actions  | time window |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------- |
-| [`CommentSnippet`](#21---commentsnippet)               | - `CreateSnippetComment` - `Opt` - `Rep`  <br>- `CreateSnippetCommentWithThread` - `Opt` - `Rep`                                                      | 300s        |
+| [`CommentSnippet`](#21---commentsnippet)               | - `CreateSnippetComment` - `Opt` - `Rep`  <br>- `CreateSnippetThread` - `Opt` - `Rep`                                                      | 300s        |
 
 # 1 - Actions
 > - `Detection` are the values used to detect what action has been performed.
@@ -31,7 +31,7 @@ Event triggered when a comment is created in a snippet.
 - `comment.id` = `target_id`
 - `comment.body` = `note.body`
 
-## 1.2 - CreateSnippetCommentWithThread
+## 1.2 - CreateSnippetThread
 Event triggered when a comment is created in a snippet with a thread.
 
 **Detection**:
@@ -59,7 +59,7 @@ The idea here is to group all the comments made on the same snippet. It's based 
 
 - `CreateSnippetComment` - optional and repeatable
   - `CreateSnippetComment`: `snippet.id` = `snippet.id`
-  - `CreateSnippetCommentWithThread`: `snippet.id` = `snippet.id`
-- `CreateSnippetCommentWithThread` - optional and repeatable
+  - `CreateSnippetThread`: `snippet.id` = `snippet.id`
+- `CreateSnippetThread` - optional and repeatable
   - `CreateSnippetComment`: `snippet.id` = `snippet.id`
-  - `CreateSnippetCommentWithThread`: `snippet.id` = `snippet.id`
+  - `CreateSnippetThread`: `snippet.id` = `snippet.id`
