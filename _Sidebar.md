@@ -1,6 +1,6 @@
 # Table of content
-- [Home Page](https://github.com/MrRose765/GitLab-Bot-identification/wiki)
-- [glmap - GitLab Activity Mapping](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap)
+## [Home Page](https://github.com/MrRose765/GitLab-Bot-identification/wiki)
+## [glmap - GitLab Activity Mapping](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap)
   - **Objects in common with GitHub**  
     - [Repositories](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Repositories)
     - [Issues](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap:-Issues)
