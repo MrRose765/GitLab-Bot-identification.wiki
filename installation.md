@@ -25,3 +25,13 @@ pip install -r requirements.txt
 ```
 
 *Note*: The `requirements.txt` file contains the dependencies used only in the notebooks. (Mainly for plotting)
+
+
+## API_KEY management
+
+To manage your API keys securely without modifying the source code, create a `.env` file in the root directory of the project. This file should contain your personal access tokens in the following format:
+
+```env
+GITLAB_API_KEY=glpat-<your_gitlab_token>
+GITHUB_API_KEY=ghp_<your_github_token>
+```
