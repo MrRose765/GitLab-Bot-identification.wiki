@@ -1,5 +1,7 @@
 
 # [Home Page](https://github.com/MrRose765/GitLab-Bot-identification/wiki)
+- [installation](https://github.com/MrRose765/GitLab-Bot-identification/wiki/Installation)
+
 
 # [GitLab Activity Mapping](https://github.com/MrRose765/GitLab-Bot-identification/wiki/glmap)
 ### Objects in common with GitHub  
